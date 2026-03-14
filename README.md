@@ -13,9 +13,9 @@ Azure Backup **does not natively support** NFS protocol file shares ([official d
 │  Resource Group                                      │
 │                                                      │
 │  ┌────────────────────┐    ┌───────────────────────┐ │
-│  │ Automation Account │    │ Storage Account (NFS)  │ │
-│  │  + Managed Identity│───▶│  File Share (NFS)      │ │
-│  │  + Runbook         │    │  └─ Snapshots          │ │
+│  │ Automation Account │    │ Storage Account (NFS) │ │
+│  │  + Managed Identity│──▶│  File Share (NFS)     │  │
+│  │  + Runbook         │    │  └─ Snapshots         │ │
 │  │  + Schedule (daily)│    └───────────────────────┘ │
 │  └────────────────────┘                              │
 │                                                      │
