@@ -1,0 +1,15 @@
+# State files from deployment
+deploy/.state.json
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*~
+.vscode/
+
+# Credentials / Secrets
+*.pem
+*.key
+*.pfx
+*.env

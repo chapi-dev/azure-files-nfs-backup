@@ -1,0 +1,20 @@
+{
+  "resourceGroupName": "rg-nfs-backup-poc",
+  "location": "spaincentral",
+  "storageAccountPrefix": "stnfspoc",
+  "fileShareName": "nfsshare01",
+  "fileShareQuotaGiB": 100,
+  "automationAccountName": "aa-nfs-backup-poc",
+  "runbookName": "Backup-NfsSnapshot",
+  "vnetName": "vnet-nfs-poc",
+  "vnetAddressPrefix": "10.0.0.0/16",
+  "subnetName": "snet-nfs",
+  "subnetAddressPrefix": "10.0.1.0/24",
+  "vmName": "vm-nfs-client",
+  "vmSize": "Standard_D4as_v5",
+  "vmImage": "Canonical:0001-com-ubuntu-server-jammy:22_04-lts-gen2:latest",
+  "adminUsername": "azureuser",
+  "retentionDays": 7,
+  "scheduleTimeUtc": "2099-01-01T02:00:00+00:00",
+  "scheduleName": "Daily-0200-UTC"
+}
